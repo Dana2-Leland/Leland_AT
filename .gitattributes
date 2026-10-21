@@ -1,4 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
-git add Optimization/language/languageUpdate.php
-git add email_test.php
+git add Library/ArtifactDB
+git add Library/PackageCache/com.unity.burst@6bb9aca3ef38/.Runtime/libburst-llvm-19.dylib
