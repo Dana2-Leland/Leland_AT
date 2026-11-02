@@ -12,6 +12,7 @@ namespace StarterAssets
 		public Vector2 look;
 		public bool jump;
 		public bool sprint;
+		public bool color;
 
 		[Header("Movement Settings")]
 		public bool analogMovement;
@@ -43,15 +44,23 @@ namespace StarterAssets
 		{
 			SprintInput(value.isPressed);
 		}
-#endif
 
+		public void OnChangeColor(InputValue value) 
+		{
+			ColorInput(value.isPressed);
+		}
+
+#endif
+        public void ColorInput(bool newColorState) {
+			color = newColorState; 
+		}
 
         public void MoveInput(Vector2 newMoveDirection)
 		{
 			move = newMoveDirection;
-		} 
+        }
 
-		public void LookInput(Vector2 newLookDirection)
+        public void LookInput(Vector2 newLookDirection)
 		{
 			look = newLookDirection;
 		}

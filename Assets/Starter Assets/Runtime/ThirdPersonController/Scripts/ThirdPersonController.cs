@@ -110,6 +110,11 @@ namespace StarterAssets
 
         private bool _hasAnimator;
 
+        private GameObject[] yellowCubes;
+        private GameObject[] redCubes;
+        private GameObject[] blueCubes;
+
+        private int currColorIndex = 0;
         private bool IsCurrentDeviceMouse
         {
             get
@@ -130,6 +135,12 @@ namespace StarterAssets
             {
                 _mainCamera = GameObject.FindGameObjectWithTag("MainCamera");
             }
+            yellowCubes = GameObject.FindGameObjectsWithTag("YellowCube");
+            redCubes = GameObject.FindGameObjectsWithTag("RedCube");
+            blueCubes = GameObject.FindGameObjectsWithTag("BlueCube");
+
+            visColor(currColorIndex);
+            //Debug.Log("currColorIndex = " + currColorIndex);
         }
 
         private void Start()
@@ -150,6 +161,8 @@ namespace StarterAssets
             // reset our timeouts on start
             _jumpTimeoutDelta = JumpTimeout;
             _fallTimeoutDelta = FallTimeout;
+
+
         }
 
         private void Update()
@@ -388,6 +401,54 @@ namespace StarterAssets
             {
                 AudioSource.PlayClipAtPoint(LandingAudioClip, transform.TransformPoint(_controller.center), FootstepAudioVolume);
             }
+        }
+
+        private void ChangeColor() {
+            if (_input.color) {
+                if (currColorIndex < 2) {
+                    currColorIndex++;
+                }
+                else {
+                    currColorIndex = 0;
+                }
+                visColor(currColorIndex);
+            }
+            _input.color = false;
+        }
+
+        private void visColor(int colorIndex) {
+            //Debug.Log("Yellow Cubes Found: " + yellowCubes.Length + "\n Red Cubes Found: " + redCubes.Length + "\n Blue Cubes Found: " + blueCubes.Length);
+            switch (colorIndex) {
+                case 0: //yellow on, red off, blue off. No unnecessary conditions since it's the start
+                    //Debug.Log("Case 0 Triggered");
+                    toggleColorVis(yellowCubes, true, "yellow");
+                    toggleColorVis(redCubes, false, "red");
+                    toggleColorVis(blueCubes, false, "blue");
+                    break;
+                case 1: //yellow off, red on, blue off
+                    //Debug.Log("Case 1 Triggered");
+                    toggleColorVis(yellowCubes, false, "yellow");
+                    toggleColorVis(redCubes, true, "red");
+                    //toggleColorVis(blueCubes, false, "blue"); //unnecessary, blue will already be off
+                    break;
+                case 2: //yellow off, red off, blue on
+                    //Debug.Log("Case 2 Triggered");
+                    //toggleColorVis(yellowCubes, false, "yellow"); //unnecessary, yellow will already be off
+                    toggleColorVis(redCubes, false, "red");
+                    toggleColorVis(blueCubes, true, "blue");
+                    break;
+            }
+            //visColor(0); //if none of the cases triggered, then colorIndex >2, and needs to be reset
+        }
+
+        private void toggleColorVis(GameObject[] color, bool torf, string colorTitle) {
+            //Debug.Log(colorTitle + " -- current color toggle");
+            for (int i = 0; i < color.Length; i++)
+            {
+                color[i].SetActive(torf);
+                //Debug.Log(color[i] + "set " + torf);
+            }
+
         }
     }
 }
