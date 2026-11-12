@@ -1,5 +1,7 @@
 ﻿<Solution>
+  <Project Path="Unity.ProBuilder.Examples.csproj" />
   <Project Path="Unity.StarterAssets.Editor.csproj" />
+  <Project Path="Unity.ProBuilder.Examples.Editor.csproj" />
   <Project Path="Unity.StarterAssets.csproj" />
   <Project Path="URPWizard.csproj" />
 </Solution>
