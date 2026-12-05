@@ -1,5 +1,5 @@
 sceneSetups:
-- path: Assets/Starter Assets/Sample/ThirdPersonController/Playground.unity
+- path: Assets/Scenes/CamAndHUDControl.unity
   isLoaded: 1
   isActive: 1
   isSubScene: 0

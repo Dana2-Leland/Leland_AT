@@ -8,6 +8,7 @@ TagManager:
   - RedCube
   - BlueCube
   - YellowCube
+  - GreenCube
   layers:
   - Default
   - TransparentFX

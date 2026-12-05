@@ -1,14 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\d2-leland\\Documents\\GitHub\\Leland_AT\\",
+  "WorkspaceRootPath": "D:\\Leland_AT\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\d2-leland\\Documents\\GitHub\\Leland_AT\\Assets\\Starter Assets\\Runtime\\ThirdPersonController\\Scripts\\ThirdPersonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Starter Assets\\Runtime\\ThirdPersonController\\Scripts\\ThirdPersonController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AB61F2C3-3F0B-4A51-EFC3-3C066B1D02DB}|tech.eyeware.beam-eye-tracker.Runtime.csproj|d:\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\runtime\\scripts\\immersivehudpanelbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAC39434-E312-B28E-5AB1-033853F0D251}|Unity.StarterAssets.csproj|c:\\users\\d2-leland\\documents\\github\\leland_at\\assets\\starter assets\\runtime\\inputsystem\\starterassetsinputs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DAC39434-E312-B28E-5AB1-033853F0D251}|Unity.StarterAssets.csproj|solutionrelative:assets\\starter assets\\runtime\\inputsystem\\starterassetsinputs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\leland_at\\assets\\samples\\beam eye tracker plugin\\2.1.0\\beam eye tracker demo\\scripts\\playerbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\samples\\beam eye tracker plugin\\2.1.0\\beam eye tracker demo\\scripts\\playerbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\leland_at\\assets\\myscripts\\colormanagerdana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\myscripts\\colormanagerdana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,27 +25,41 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "StarterAssetsInputs.cs",
-              "DocumentMoniker": "C:\\Users\\d2-leland\\Documents\\GitHub\\Leland_AT\\Assets\\Starter Assets\\Runtime\\InputSystem\\StarterAssetsInputs.cs",
-              "RelativeDocumentMoniker": "Assets\\Starter Assets\\Runtime\\InputSystem\\StarterAssetsInputs.cs",
-              "ToolTip": "C:\\Users\\d2-leland\\Documents\\GitHub\\Leland_AT\\Assets\\Starter Assets\\Runtime\\InputSystem\\StarterAssetsInputs.cs",
-              "RelativeToolTip": "Assets\\Starter Assets\\Runtime\\InputSystem\\StarterAssetsInputs.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "ImmersiveHUDPanelBehaviour.cs",
+              "DocumentMoniker": "D:\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
+              "RelativeDocumentMoniker": "..\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
+              "ToolTip": "D:\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
+              "RelativeToolTip": "..\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAMwGoAAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-02T17:11:13.68Z"
+              "WhenOpened": "2026-12-05T16:56:21.815Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ThirdPersonController.cs",
-              "DocumentMoniker": "C:\\Users\\d2-leland\\Documents\\GitHub\\Leland_AT\\Assets\\Starter Assets\\Runtime\\ThirdPersonController\\Scripts\\ThirdPersonController.cs",
-              "RelativeDocumentMoniker": "Assets\\Starter Assets\\Runtime\\ThirdPersonController\\Scripts\\ThirdPersonController.cs",
-              "ToolTip": "C:\\Users\\d2-leland\\Documents\\GitHub\\Leland_AT\\Assets\\Starter Assets\\Runtime\\ThirdPersonController\\Scripts\\ThirdPersonController.cs",
-              "RelativeToolTip": "Assets\\Starter Assets\\Runtime\\ThirdPersonController\\Scripts\\ThirdPersonController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "PlayerBehaviour.cs",
+              "DocumentMoniker": "D:\\Leland_AT\\Assets\\Samples\\Beam Eye Tracker Plugin\\2.1.0\\Beam Eye Tracker Demo\\Scripts\\PlayerBehaviour.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\Beam Eye Tracker Plugin\\2.1.0\\Beam Eye Tracker Demo\\Scripts\\PlayerBehaviour.cs",
+              "ToolTip": "D:\\Leland_AT\\Assets\\Samples\\Beam Eye Tracker Plugin\\2.1.0\\Beam Eye Tracker Demo\\Scripts\\PlayerBehaviour.cs",
+              "RelativeToolTip": "Assets\\Samples\\Beam Eye Tracker Plugin\\2.1.0\\Beam Eye Tracker Demo\\Scripts\\PlayerBehaviour.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T12:03:29.798Z",
+              "WhenOpened": "2026-12-05T17:02:34.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ColorManagerDana.cs",
+              "DocumentMoniker": "D:\\Leland_AT\\Assets\\MyScripts\\ColorManagerDana.cs",
+              "RelativeDocumentMoniker": "Assets\\MyScripts\\ColorManagerDana.cs",
+              "ToolTip": "D:\\Leland_AT\\Assets\\MyScripts\\ColorManagerDana.cs",
+              "RelativeToolTip": "Assets\\MyScripts\\ColorManagerDana.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T17:48:58.531Z",
               "EditorCaption": ""
             }
           ]
