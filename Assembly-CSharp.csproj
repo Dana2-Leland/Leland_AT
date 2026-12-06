@@ -49,13 +49,10 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.3.19f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\MyScripts\ColorManagerDana.cs" />
     <Compile Include="Assets\Samples\Beam Eye Tracker Plugin\2.1.0\Beam Eye Tracker Demo\Scripts\PlayerBehaviour.cs" />
+    <Compile Include="Assets\Samples\Beam Eye Tracker Plugin\2.1.0\Beam Eye Tracker Demo\Scripts\CheckpointSystem\CheckpointManager.cs" />
+    <Compile Include="Assets\Samples\Beam Eye Tracker Plugin\2.1.0\Beam Eye Tracker Demo\Scripts\CheckpointSystem\Checkpoint.cs" />
     <Compile Include="Assets\Samples\Beam Eye Tracker Plugin\2.1.0\Beam Eye Tracker Demo\Scripts\PlayerControls.cs" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Assets\Starter Assets\Sample\Environment\Shaders\Built-in_RP\Triplanar.shader" />
-    <None Include="Assets\Starter Assets\Sample\Environment\Shaders\Built-in_RP\ArmatureShader.shader" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
@@ -1362,9 +1359,6 @@
   <ItemGroup>
     <ProjectReference Include="Unity.ProBuilder.Examples.Editor.csproj" />
     <ProjectReference Include="tech.eyeware.beam-eye-tracker.Runtime.csproj" />
-    <ProjectReference Include="Unity.StarterAssets.csproj" />
-    <ProjectReference Include="Unity.StarterAssets.Editor.csproj" />
-    <ProjectReference Include="URPWizard.csproj" />
     <ProjectReference Include="Unity.ProBuilder.Examples.csproj" />
   </ItemGroup>
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />

@@ -3,15 +3,14 @@
   "WorkspaceRootPath": "D:\\Leland_AT\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AB61F2C3-3F0B-4A51-EFC3-3C066B1D02DB}|tech.eyeware.beam-eye-tracker.Runtime.csproj|d:\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\runtime\\scripts\\immersivehudpanelbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\leland_at\\assets\\samples\\beam eye tracker plugin\\2.1.0\\beam eye tracker demo\\scripts\\playerbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\samples\\beam eye tracker plugin\\2.1.0\\beam eye tracker demo\\scripts\\playerbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\leland_at\\assets\\myscripts\\colormanagerdana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\myscripts\\colormanagerdana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,19 +22,6 @@
           "DockedWidth": 200,
           "SelectedChildIndex": 1,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ImmersiveHUDPanelBehaviour.cs",
-              "DocumentMoniker": "D:\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
-              "RelativeDocumentMoniker": "..\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
-              "ToolTip": "D:\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
-              "RelativeToolTip": "..\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAMwGoAAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T16:56:21.815Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -51,16 +37,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ColorManagerDana.cs",
-              "DocumentMoniker": "D:\\Leland_AT\\Assets\\MyScripts\\ColorManagerDana.cs",
-              "RelativeDocumentMoniker": "Assets\\MyScripts\\ColorManagerDana.cs",
-              "ToolTip": "D:\\Leland_AT\\Assets\\MyScripts\\ColorManagerDana.cs",
-              "RelativeToolTip": "Assets\\MyScripts\\ColorManagerDana.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAZAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "ImmersiveHUDPanelBehaviour.cs",
+              "DocumentMoniker": "D:\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
+              "RelativeDocumentMoniker": "..\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
+              "ToolTip": "D:\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
+              "RelativeToolTip": "..\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAwwPQAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T17:48:58.531Z",
+              "WhenOpened": "2026-12-06T15:33:18.609Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ImmersiveHUDPanelBehaviour.cs",
+              "DocumentMoniker": "D:\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
+              "RelativeDocumentMoniker": "..\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
+              "ToolTip": "D:\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
+              "RelativeToolTip": "..\\beam_eye_tracker_sdk-2.1.0\\unity\\beam-eye-tracker-plugin\\Runtime\\Scripts\\ImmersiveHUDPanelBehaviour.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAMwGoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T16:56:21.815Z"
             }
           ]
         }

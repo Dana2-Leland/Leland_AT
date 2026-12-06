@@ -9,6 +9,7 @@ TagManager:
   - BlueCube
   - YellowCube
   - GreenCube
+  - Checkpoint
   layers:
   - Default
   - TransparentFX

@@ -1,3 +1,5 @@
+using Unity.Cinemachine;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -7,15 +9,17 @@ public class PlayerBehaviour : MonoBehaviour
     public float moveSpeed = 5f; // Walking speed
     public float gravity = -9.81f; // Gravity force
     public float rotationSpeed = 90f; // Rotation speed in degrees per second
+
+    public float jumpForce = 2.0f;
     public CharacterController controller; // Reference to CharacterController component
 
     private Vector3 velocity; // Tracks falling velocity (for gravity)
     private PlayerControls controls; // Input Actions class
     private Vector2 moveInput; // WASD input
 
-    private bool colorInput;
-    private ColorManagerDana colorManager;
+    private Vector2 lookInput;
 
+    public CheckpointManager checkpointManager;
     void Awake()
     {
         // Initialize Input Actions (only need Move action)
@@ -23,10 +27,11 @@ public class PlayerBehaviour : MonoBehaviour
         controls.Player.Move.performed += ctx => moveInput = ctx.ReadValue<Vector2>();
         controls.Player.Move.canceled += ctx => moveInput = Vector2.zero;
 
-        controls.Player.ChangeColor.performed += ctx => colorInput = true;
-        controls.Player.ChangeColor.canceled += ctx => colorInput = false;
+        controls.Player.Look.performed += ctx => lookInput = ctx.ReadValue<Vector2>();
+        controls.Player.Look.canceled += ctx => lookInput = Vector2.zero;
 
-        colorManager = GameObject.Find("ColorManager").GetComponent<ColorManagerDana>();
+        //Add Checkpoint Manager
+        checkpointManager = GameObject.Find("CheckpointManager").GetComponent<CheckpointManager>();
     }
 
     void Start()
@@ -67,14 +72,29 @@ public class PlayerBehaviour : MonoBehaviour
 
         if (controller == null) return;
 
-        // --- Rotation (Left/Right) ---
+        /*
+         // --- Rotation (Left/Right) ---
         float rotationInput = moveInput.x; // A/D input (-1 for A, 1 for D)
         float rotationAmount = rotationInput * rotationSpeed * Time.deltaTime;
         transform.Rotate(Vector3.up * rotationAmount);
+         */
+        
 
         // --- Movement (Up/Down) ---
         Vector3 move = transform.forward * moveInput.y;
         controller.Move(move * moveSpeed * Time.deltaTime);
+
+        // --- Movement (Up/Down) ---
+        Vector3 moveLR = transform.right * moveInput.x;
+        controller.Move(moveLR * moveSpeed * Time.deltaTime);
+
+        // --- Movement (Jump) ---
+        Vector3 moveJump = new Vector3(0.0f, 10f, 0.0f);
+        if (controls.Player.Jump.WasPressedThisFrame())
+        {
+            //controller.Move(moveJump * moveSpeed * Time.deltaTime);
+            velocity.y = Mathf.Sqrt(jumpForce * -2f * gravity);
+        }
 
         // --- Gravity ---
         if (!controller.isGrounded)
@@ -87,13 +107,17 @@ public class PlayerBehaviour : MonoBehaviour
         }
         controller.Move(velocity * Time.deltaTime);
 
-        if (colorInput) {
-            //Debug.Log("Color Input");
-            colorManager.allColorsOffExcept("green");
+        // -- Look Rotation X --
+        transform.localRotation = Quaternion.Euler(0f, lookInput.x/2, 0f);
+
+        if (controls.Player.Respawn.WasPressedThisFrame()) {
+            Vector3 respawnPos = checkpointManager.getBestCheckpointPosition();
+            controller.enabled = false;
+            Debug.Log("RespawnPos = " + respawnPos );
+            controller.transform.position = respawnPos;
+            controller.enabled = true;
+        }
+        
         }
 
-        
-    }
-
-    
 }
