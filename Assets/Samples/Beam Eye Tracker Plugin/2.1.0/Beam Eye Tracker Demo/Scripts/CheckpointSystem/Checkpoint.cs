@@ -18,6 +18,5 @@ public class Checkpoint : MonoBehaviour
     private void OnTriggerEnter(Collider collider)
     {
         checkpointManager.enterCheckPoint(this.gameObject);
-        Debug.Log("checkpoint entered, position " + this.gameObject.transform.position);
     }
 }

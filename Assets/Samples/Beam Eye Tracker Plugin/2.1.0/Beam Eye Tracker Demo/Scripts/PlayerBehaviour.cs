@@ -1,3 +1,4 @@
+using System.Collections;
 using Unity.Cinemachine;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -19,6 +20,7 @@ public class PlayerBehaviour : MonoBehaviour
 
     private Vector2 lookInput;
 
+    private float jumpTime = 0f;
     public CheckpointManager checkpointManager;
     void Awake()
     {
@@ -59,7 +61,7 @@ public class PlayerBehaviour : MonoBehaviour
         controls.Player.Disable();
     }
 
-    void Update()
+    void FixedUpdate()
     {
         if (Input.GetKeyDown(KeyCode.Escape))
         {
@@ -90,10 +92,14 @@ public class PlayerBehaviour : MonoBehaviour
 
         // --- Movement (Jump) ---
         Vector3 moveJump = new Vector3(0.0f, 10f, 0.0f);
-        if (controls.Player.Jump.WasPressedThisFrame())
+        if (jumpTime > 0f) {
+            jumpTime -= Time.deltaTime;
+            Debug.Log(jumpTime + "" + (jumpTime<=0f));
+        }
+        if (controls.Player.Jump.WasPressedThisFrame() && jumpTime <= 0f)
         {
-            //controller.Move(moveJump * moveSpeed * Time.deltaTime);
             velocity.y = Mathf.Sqrt(jumpForce * -2f * gravity);
+            jumpTime = .5f;
         }
 
         // --- Gravity ---
@@ -108,7 +114,7 @@ public class PlayerBehaviour : MonoBehaviour
         controller.Move(velocity * Time.deltaTime);
 
         // -- Look Rotation X --
-        transform.localRotation = Quaternion.Euler(0f, lookInput.x/2, 0f);
+        transform.localRotation = Quaternion.Euler(-lookInput.y/2, lookInput.x / 2, 0f);
 
         if (controls.Player.Respawn.WasPressedThisFrame()) {
             Vector3 respawnPos = checkpointManager.getBestCheckpointPosition();
@@ -119,5 +125,7 @@ public class PlayerBehaviour : MonoBehaviour
         }
         
         }
+
+
 
 }
