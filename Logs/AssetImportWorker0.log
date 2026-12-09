@@ -1,22 +1,22 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.3/staging' branch; Version is '6000.3.19f1 (7689f4515d75) revision 7768564'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-d2-leland" at "2026-12-08T12:31:08.6143836Z"
 OS: 'Windows 11  (10.0.26200) Education' Language: 'en' Physical Memory: 65241 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-d2-leland" at "2026-12-09T13:08:19.5230246Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-08T12:31:08Z
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 28632, path: "C:/Program Files/Unity/Hub/Editor/6000.3.19f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+Date: 2026-12-09T13:08:19Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 16028, path: "C:/Program Files/Unity/Hub/Editor/6000.3.19f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.1+9fbee8e
-  Session Id:              40fe01829c0e4f6780a3ba0d43af1ea2
-  Correlation Id:          7ce8d84edfc14790e9925377ad3a0665
-  External correlation Id: 8910827013887018632
+  Session Id:              a3b0be1cf45c4d25bd1ab930fd8f32c8
+  Correlation Id:          de8f685f56b0e272ea2f0c3d8d1bdca8
+  External correlation Id: 7744255658439755453
   Machine Id:              LShUbBSiUovmZEy1+Ee571w3CXs=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-d2-leland" (connect: 0.00s, validation: 0.00s, handshake: 0.18s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-d2-leland-notifications" at "2026-12-08T12:31:08.8018001Z"
-[Licensing::Module] Licensing Background thread has ended after 0.19s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-d2-leland" (connect: 0.00s, validation: 0.01s, handshake: 0.12s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-d2-leland-notifications" at "2026-12-09T13:08:19.652644Z"
+[Licensing::Module] Licensing Background thread has ended after 0.13s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.3.19f1\Editor\Unity.exe
@@ -30,9 +30,9 @@ D:/Leland_AT
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-62209
+53810
 -parentPid
-27800
+31536
 -analyticsCloudUserId
 anonymous
 -analyticsCloudProjectId
@@ -84,12 +84,12 @@ D:/Leland_AT
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [17752]  Target information:
+Player connection [17204]  Target information:
 
-Player connection [17752]  * "[IP] 164.11.77.63 [Port] 0 [Flags] 2 [Guid] 1621371313 [EditorId] 1621371313 [Version] 1048832 [Id] WindowsEditor(7,STU-CZC3507FDV) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [17204]  * "[IP] 164.11.77.63 [Port] 0 [Flags] 2 [Guid] 118922745 [EditorId] 118922745 [Version] 1048832 [Id] WindowsEditor(7,STU-CZC3507FDV) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [17752] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [17752] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [17204] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [17204] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 11
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -101,7 +101,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 29.86 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 10.65 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.19f1 (7689f4515d75)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.19f1/Editor/Data/Resources/UnitySubsystems
@@ -119,7 +119,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.19f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.19f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.19f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56772
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56996
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.19f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
@@ -138,8 +138,8 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.19f1/
   Expiration: Unlimited
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.19f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.19f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
-Registered in 0.027824 seconds.
-- Loaded All Assemblies, in  0.484 seconds
+Registered in 0.009043 seconds.
+- Loaded All Assemblies, in  0.371 seconds
 Native extension for LinuxStandalone target not found
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
@@ -154,35 +154,35 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.278 seconds
-Domain Reload Profiling: 759ms
-	BeginReloadAssembly (223ms)
+- Finished resetting the current domain, in  0.298 seconds
+Domain Reload Profiling: 667ms
+	BeginReloadAssembly (146ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (37ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (61ms)
-	LoadAllAssembliesAndSetupDomain (152ms)
-		LoadAssemblies (231ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (41ms)
+	LoadAllAssembliesAndSetupDomain (144ms)
+		LoadAssemblies (148ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (139ms)
-			TypeCache.Refresh (138ms)
-				TypeCache.ScanAssembly (127ms)
+		AnalyzeDomain (137ms)
+			TypeCache.Refresh (135ms)
+				TypeCache.ScanAssembly (124ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (278ms)
+	FinalizeReload (298ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (254ms)
+		SetupLoadedEditorAssemblies (264ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (69ms)
+			InitializePlatformSupportModulesInManaged (73ms)
 			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (53ms)
-			ProcessInitializeOnLoadAttributes (90ms)
-			ProcessInitializeOnLoadMethodAttributes (39ms)
+			BeforeProcessingInitializeOnLoad (55ms)
+			ProcessInitializeOnLoadAttributes (93ms)
+			ProcessInitializeOnLoadMethodAttributes (41ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -206,11 +206,11 @@ Import Worker Mode flag is 0x00
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  1.068 seconds
+- Loaded All Assemblies, in  4.136 seconds
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 6.85 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 5.22 ms, found 5 plugins.
 Native extension for LinuxStandalone target not found
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
@@ -220,7 +220,7 @@ Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInter
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 7.10 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 6.17 ms, found 5 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
@@ -232,58 +232,53 @@ Refreshing native plugins compatible for Editor in 7.10 ms, found 5 plugins.
 [MODES] Loading mode Default (0) for mode-current-id-Leland_AT_5
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.670 seconds
-Domain Reload Profiling: 1737ms
-	BeginReloadAssembly (241ms)
+- Finished resetting the current domain, in  0.724 seconds
+Domain Reload Profiling: 4857ms
+	BeginReloadAssembly (171ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (3ms)
+		DisableScriptedObjects (4ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (19ms)
-	RebuildCommonClasses (33ms)
+	RebuildCommonClasses (27ms)
 	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (52ms)
-	LoadAllAssembliesAndSetupDomain (733ms)
-		LoadAssemblies (709ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (3890ms)
+		LoadAssemblies (3798ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (212ms)
+		AnalyzeDomain (210ms)
 			TypeCache.Refresh (155ms)
-				TypeCache.ScanAssembly (140ms)
+				TypeCache.ScanAssembly (141ms)
 			BuildScriptInfoCaches (44ms)
 			ResolveRequiredComponents (8ms)
-	FinalizeReload (671ms)
+	FinalizeReload (724ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (485ms)
+		SetupLoadedEditorAssemblies (539ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (17ms)
+			InitializePlatformSupportModulesInManaged (18ms)
 			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (93ms)
-			ProcessInitializeOnLoadAttributes (292ms)
-			ProcessInitializeOnLoadMethodAttributes (75ms)
-			AfterProcessingInitializeOnLoad (5ms)
+			BeforeProcessingInitializeOnLoad (96ms)
+			ProcessInitializeOnLoadAttributes (338ms)
+			ProcessInitializeOnLoadMethodAttributes (80ms)
+			AfterProcessingInitializeOnLoad (4ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (8ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
-Refreshing native plugins compatible for Editor in 14.61 ms, found 5 plugins.
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
+Refreshing native plugins compatible for Editor in 5.62 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7220 unused Assets / (4.6 MB). Loaded Objects now: 8050.
-Memory consumption went from 163.5 MB to 158.9 MB.
-Total: 5.962000 ms (FindLiveObjects: 0.433100 ms CreateObjectMapping: 0.252000 ms MarkObjects: 3.749300 ms  DeleteObjects: 1.526800 ms)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 7218 unused Assets / (4.4 MB). Loaded Objects now: 8050.
+Memory consumption went from 163.9 MB to 159.5 MB.
+Total: 5.837900 ms (FindLiveObjects: 0.426800 ms CreateObjectMapping: 0.385700 ms MarkObjects: 3.627000 ms  DeleteObjects: 1.397800 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 19588.308337 seconds.
-  path: Assets/Samples/Beam Eye Tracker Plugin/2.1.0/Beam Eye Tracker Demo/Scripts/CheckpointSystem/Checkpoint.cs
-  artifactKey: Guid(f7af4f2c7671eb548946061245f26aeb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Curl error 3: URL rejected: Malformed input to a URL function
-Start importing Assets/Samples/Beam Eye Tracker Plugin/2.1.0/Beam Eye Tracker Demo/Scripts/CheckpointSystem/Checkpoint.cs using Guid(f7af4f2c7671eb548946061245f26aeb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '39bae5b2d1b5a4ea1592a8c93d2eecf5') in 0.1222603 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 32755.201598 seconds.
+  path: Assets/Scenes/0.unity
+  artifactKey: Guid(6b46afe957819674a8dfb6bcad7bcac0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/0.unity using Guid(6b46afe957819674a8dfb6bcad7bcac0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c08d6e62fea38b6ecce0e807bb27b72f') in 0.0433128 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorkerClient::OnTransportError - code=2 error=End of file
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0

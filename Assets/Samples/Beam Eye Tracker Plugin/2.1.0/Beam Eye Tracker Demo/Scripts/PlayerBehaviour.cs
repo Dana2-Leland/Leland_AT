@@ -49,6 +49,7 @@ public class PlayerBehaviour : MonoBehaviour
             enabled = false;
             return;
         }
+        Cursor.visible = false;
     }
 
     void OnEnable()
@@ -61,7 +62,7 @@ public class PlayerBehaviour : MonoBehaviour
         controls.Player.Disable();
     }
 
-    void FixedUpdate()
+    void Update()
     {
         if (Input.GetKeyDown(KeyCode.Escape))
         {
@@ -94,12 +95,12 @@ public class PlayerBehaviour : MonoBehaviour
         Vector3 moveJump = new Vector3(0.0f, 10f, 0.0f);
         if (jumpTime > 0f) {
             jumpTime -= Time.deltaTime;
-            Debug.Log(jumpTime + "" + (jumpTime<=0f));
+            //Debug.Log(jumpTime + "" + (jumpTime<=0f));
         }
         if (controls.Player.Jump.WasPressedThisFrame() && jumpTime <= 0f)
         {
             velocity.y = Mathf.Sqrt(jumpForce * -2f * gravity);
-            jumpTime = .5f;
+            jumpTime = 1.5f;
         }
 
         // --- Gravity ---
@@ -113,7 +114,7 @@ public class PlayerBehaviour : MonoBehaviour
         }
         controller.Move(velocity * Time.deltaTime);
 
-        // -- Look Rotation X --
+        // -- Look Rotation --
         transform.localRotation = Quaternion.Euler(-lookInput.y/2, lookInput.x / 2, 0f);
 
         if (controls.Player.Respawn.WasPressedThisFrame()) {
